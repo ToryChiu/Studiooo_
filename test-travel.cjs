@@ -34,6 +34,7 @@ async function run() {
     assert.equal($('total').textContent, price);
     assert.equal($('deposit').textContent, deposit);
     assert.equal($('balance').textContent, balance);
+    assert.ok($('quote-text').value.includes('摄影报价：' + price));
   }
   assert.equal($('minus').disabled, true);
   $('minus').click(); assert.equal($('people').textContent, '3');
@@ -62,6 +63,7 @@ async function run() {
   $('copy').click(); await tick();
   assert.ok(copied.includes('摄影报价：¥1,500'));
   assert.ok(names.every(n => copied.includes(n)));
+  assert.equal($('quote-text').value, copied);
   $('save-spot').click(); assert.ok(!$('selected').textContent.includes(names.at(-1)));
   const oldTheme = d.documentElement.dataset.theme;
   $('themeToggle').click(); assert.notEqual(d.documentElement.dataset.theme, oldTheme);
