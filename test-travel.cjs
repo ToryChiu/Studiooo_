@@ -91,7 +91,7 @@ async function run() {
   for (let i = 0; i < 13; i++) $('month-next').click();
   assert.ok(day('2028-02-29'), 'Leap-year February'); day('2028-02-29').click();
   assert.ok($('quote-text').value.includes('2028年2月29日'));
-  $('wechat-copy').click(); await tick(); assert.equal(copied, 'Studiooo_');
+  d.querySelector('#wechat [data-copy-wechat]').click(); await tick(); assert.equal(copied, 'Studiooo_');
   assert.ok(fs.existsSync(root + $('wechat-qr').getAttribute('src')));
   const oldTheme = d.documentElement.dataset.theme;
   $('themeToggle').click(); assert.notEqual(d.documentElement.dataset.theme, oldTheme);
