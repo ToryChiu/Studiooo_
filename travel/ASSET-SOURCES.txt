@@ -1,0 +1,28 @@
+Travel page assets — 2026-12-11
+
+moscow.svg: City overview rendered from OpenFreeMap vector data snapshot
+20261122_124456_pt (zoom 11, bounded Moscow area). Geographic data:
+OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright
+OpenMapTiles schema: https://openmaptiles.org/
+Provider: https://openfreemap.org/
+Derived SVG styling: Studiooo_. Projection: Web Mercator.
+Bounds: west 37.20, north 55.94, east 38.06, south 55.53.
+This is a city overview, not street-level navigation or a satellite image.
+No remote map service is requested by visitors.
+
+images/place-*.webp: Wikimedia Commons photographs. Individual original URLs,
+authors, licenses and source pages are preserved in photos.json and credited
+in the visible location cards. Adaptation: resized and converted to WebP.
+CC BY / CC BY-SA versions: https://creativecommons.org/licenses/
+Free Art License (FAL): https://artlibre.org/licence/lal/en/
+Each image retains its original license; no ownership claim is made.
+
+images/client-*.webp: Photography by 秋鴿, selected from the owner's supplied
+旅拍·写真客片 collection. Ten titles, original post IDs, collection cover URLs
+and verification date are preserved in gallery.json. No invented posts.
+Source collection:
+https://www.xiaohongshu.com/collection/item/6871bdc80191000000000001
+Browser observed collection: 旅拍·写真客片 / 秋鴿 / 收录74篇笔记.
+Adaptation: resized and converted to WebP; original composite covers retained.
+Individual note access may be restricted by Xiaohongshu; collection and App
+fallback are kept visible on the page.
