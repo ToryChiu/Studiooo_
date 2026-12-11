@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f8f7f4">
+<meta name="studio-version" content="wedding-20261211-1">
 <meta name="description" content="秋鸽 Studiooo_ 婚纱摄影与动态影像：莫斯科、圣彼得堡专属拍摄方案自由组合与实时报价。">
-<title>秋鸽 Studiooo_｜专属婚纱影像方案</title>
+<title>秋鸽 Studiooo_｜婚纱拍摄&amp;报价</title>
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#2b2926;background:#f8f7f4;-webkit-text-size-adjust:100%}
 *{box-sizing:border-box}
@@ -30,11 +31,20 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
 </style>
 <link rel="stylesheet" href="studio-visual.css?v=approved-20261011-1">
 <script>try{var savedTheme=localStorage.getItem("studio-theme");document.documentElement.dataset.theme=savedTheme==="dark"||savedTheme==="light"?savedTheme:window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}catch(e){}</script>
+<style>
+.portal-button{display:inline-block;margin-top:14px;padding:12px 18px;min-height:44px;border:1px solid var(--edge);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;font-size:13px;cursor:pointer}.portal-button:active{transform:scale(.98)}
+.date-modes{display:flex;gap:8px}.date-modes button{flex:1;min-height:44px;border:1px solid var(--edge);border-radius:10px;font:inherit;font-size:13px;background:var(--surface);color:var(--muted);cursor:pointer}.date-modes button[aria-pressed=true]{border-color:var(--accent);color:var(--text);background:color-mix(in srgb,var(--accent) 12%,var(--surface))}
+.date-month{display:flex;align-items:center;justify-content:space-between;margin:18px 0 12px;gap:10px}.date-month h3{margin:0;font-size:16px;font-weight:500}.date-month button{width:42px;height:42px;font:24px Georgia,serif;border:1px solid var(--edge);border-radius:9px;background:var(--surface);color:var(--text);cursor:pointer}.date-month button:disabled{opacity:.3;cursor:default}
+.date-week,.date-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.date-week{color:var(--muted);font-size:11px;text-align:center;margin-bottom:8px}.date-days button,.date-blank{min-height:42px;min-width:0}.date-days button{position:relative;padding:4px 0;border:1px solid transparent;border-radius:8px;font:inherit;font-size:13px;background:transparent;color:var(--text);cursor:pointer;font-variant-numeric:tabular-nums}.date-days button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 16%,var(--surface));border-color:var(--edge)}.date-days button.range-edge{border-color:var(--accent);font-weight:600}.date-days button.pending{border:1px dashed var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--surface))}.date-days button.is-today:after{content:'';position:absolute;bottom:4px;left:calc(50% - 2px);width:4px;height:4px;border-radius:50%;background:var(--accent)}.date-days button:disabled{opacity:.25;cursor:default}
+.date-ranges{display:flex;gap:8px;flex-wrap:wrap}.date-ranges button{border:1px solid var(--edge);border-radius:9px;padding:9px 11px;background:var(--surface);color:var(--text);font:inherit;font-size:12px;line-height:1.6;text-align:left;cursor:pointer}.date-tools{display:flex;gap:12px;margin-top:10px}.date-tools button{padding:8px 0;border:0;background:transparent;color:var(--muted);font:inherit;font-size:12px;cursor:pointer}.date-tools button:disabled{opacity:.35;cursor:default}.action:disabled{opacity:.45;cursor:default}.date-days button:focus-visible,.portal-button:focus-visible,.date-modes button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wechat-panel{text-align:center}.wechat-image{display:block;width:100%;max-width:340px;height:auto;margin:20px auto 12px;background:white;border-radius:12px}.wechat-id{font-size:13px;color:var(--muted)}.wechat-id code{color:var(--text);font-size:15px;user-select:text}.wechat-panel .portal-button{margin-top:2px}@media(max-width:380px){.date-week,.date-days{gap:2px}.date-days button{font-size:12px}}
+
+</style>
 </head>
 <body>
 <div class="studio-dappled-stage" aria-hidden="true"><div class="dappled-sunlight"></div><svg id="dappledLeaves" viewBox="0 0 1200 1000" preserveAspectRatio="xMaxYMin slice"></svg></div>
 <div class="studio-neon-stage" aria-hidden="true"><div class="studio-neon-spill"></div><div class="studio-neon-tube"></div></div>
-<nav class="site-nav" aria-label="网站导航"><div class="nav-inner"><div class="page-tabs"><span class="tab-indicator" aria-hidden="true"></span><a href="#plan" aria-current="page">报价&amp;拍摄计划</a><a href="#gallery">客片展示</a><a href="#faq">FAQ</a><a href="#booking-info">约拍须知</a><a href="#about" aria-label="ABOUT / 关于摄影师">ABOUT</a></div><button type="button" class="theme-toggle" id="themeToggle" aria-label="切换暗色模式" aria-pressed="false"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.1A9 9 0 0 1 10.9 3.2 9 9 0 1 0 20.8 13.1Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div></nav>
+<nav class="site-nav" aria-label="网站导航"><div class="nav-inner"><div class="page-tabs"><span class="tab-indicator" aria-hidden="true"></span><a href="#plan" aria-current="page">婚纱拍摄&amp;报价</a><a href="#gallery">客片展示</a><a href="#faq">FAQ</a><a href="#booking-info">约拍须知</a><a href="#about" aria-label="ABOUT / 关于摄影师">ABOUT</a></div><button type="button" class="theme-toggle" id="themeToggle" aria-label="切换暗色模式" aria-pressed="false"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13.1A9 9 0 0 1 10.9 3.2 9 9 0 1 0 20.8 13.1Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div></nav>
 <nav class="line-sidebar" aria-label="当前页面章节"><ul id="sectionLinks"></ul></nav><div class="scroll-label" id="scrollLabel" aria-hidden="true">城市</div>
 <main>
 <header><div class="brand">秋鸽 Studiooo_</div><p class="eyebrow">WEDDING PHOTOGRAPHY & FILMS</p><h1 class="hero">Made of Moments.</h1><p class="hint">为你们的故事，选择恰到好处的影像。</p></header>
@@ -61,6 +71,12 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
 <p id="routeNotice" class="notice" aria-live="polite"></p></div></div>
 <p class="subheading">摄影师自由创作</p><label class="choice location-choice"><input type="checkbox" name="freestyle" value="yes"><span class="tile"><span class="name">让摄影师发现附近的惊喜 ✦</span><span class="meta">不局限于常规热门打卡地。摄影师可能根据当天的光线、天气及拍摄状态，带您探索附近的历史街巷、特色建筑或适合休息与拍摄的咖啡馆。不另收费，不占常规地点名额，不承诺增加景点，不延长约定拍摄时段。</span></span></label>
 <p id="remoteFreestyle" class="hint hidden">自由创作仅限武装力量大教堂场地区域内，不代表增加市区景点，也不延长约定拍摄时段。</p><label class="subheading" for="locationNote">地点备注（选填）</label><textarea id="locationNote" maxlength="500" rows="3" placeholder="喜欢的建筑、氛围或其他需求"></textarea><p class="hint">地点选择用于表达拍摄偏好，不代表逐一拍摄承诺。最终顺序与组合将结合场地规定、天气、光线、交通及新人状态由摄影师确认。</p></section>
+<section class="panel" id="weddingDates" aria-labelledby="weddingDatesHeading"><div class="section-head"><div class="eyebrow">07 / YOUR DATES</div><h2 id="weddingDatesHeading">意向拍摄时间</h2><p class="hint">选一个日期，或添加几段方便拍摄的日期区间。</p></div>
+<div class="date-modes" aria-label="日期选择方式"><button type="button" id="date-single" aria-pressed="true">单日</button><button type="button" id="date-range" aria-pressed="false">日期区间</button></div>
+<div class="date-month"><button type="button" id="month-prev" aria-label="上个月">‹</button><h3 id="month-title" aria-live="polite"></h3><button type="button" id="month-next" aria-label="下个月">›</button></div>
+<div class="date-week" aria-hidden="true"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div><div class="date-days" id="calendar-days" role="group" aria-label="拍摄日期日历"></div>
+<p class="hint" id="date-status" aria-live="polite"></p><div class="date-ranges" id="date-ranges" aria-label="已选意向日期"></div><div class="date-tools"><button type="button" id="date-cancel" hidden>取消本次选择</button><button type="button" id="date-clear">清空日期</button></div>
+<input type="hidden" id="wedding-date-value" value=""></section>
 <section class="summary" id="quote" aria-live="polite"><div class="eyebrow">YOUR PERSONAL SELECTION</div><h2>你的专属拍摄方案</h2><div id="lines"><div class="line"><span>莫斯科 · A套餐（含妆造）</span><strong>¥6,988</strong></div></div><div class="total-label">预计总价 · 人民币参考金额</div><div class="total" id="total">¥6,988</div><div class="rub" id="rub">暂无需要折算的卢布项目</div><p class="hint" style="color:#c7beb4">参考汇率：1₽ = ¥0.08375（固定预算参考，非实时）。卢布费用按此参考汇率折算，仅供预算估计，最终按付款时双方确认的汇率结算。场地入场门票和未选择的额外服务另计。此报价为初步参考，档期、场地许可、额外门票及实际方案须由摄影师确认。</p><button type="button" class="action" id="copy">复制我的方案，发给摄影师 →</button><button type="button" class="reset-button" id="resetPlan">重置方案</button></section>
 <section id="manualCopy" class="panel hidden" aria-labelledby="manualCopyHeading"><h2 id="manualCopyHeading">手动复制方案</h2><p class="hint">浏览器未允许自动复制，请长按下方文字，选择全选并复制。</p><textarea id="manualQuote" rows="12" readonly></textarea><button type="button" class="action" id="closeManualCopy">关闭</button></section>
 <!-- booking:process -->
@@ -69,6 +85,7 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
 <ol class="booking-timeline"><li><span class="booking-number" aria-hidden="true">01</span><span>沟通拍摄日期及需求</span></li><li><span class="booking-number" aria-hidden="true">02</span><span>支付定金，确认档期</span></li><li><span class="booking-number" aria-hidden="true">03</span><span>摄影师按约定时间赴约</span></li><li><span class="booking-number" aria-hidden="true">04</span><span>完成拍摄，支付尾款</span></li><li><span class="booking-number" aria-hidden="true">05</span><span>摄影师返还底片</span></li><li><span class="booking-number" aria-hidden="true">06</span><span>客人选择精修照片</span></li><li><span class="booking-number" aria-hidden="true">07</span><span>摄影师完成精修并交付</span></li></ol>
 <p class="hint">如套餐不包含精修服务，则无需进行第6、7步。</p></section>
 <!-- /booking:process -->
+<section class="panel wechat-panel" id="weddingWechat" aria-labelledby="weddingWechatHeading"><div class="eyebrow">08 / WECHAT</div><h2 id="weddingWechatHeading">微信传送门</h2><p class="hint">扫码添加摄影师，发送你的拍摄计划。</p><img id="wechat-qr" class="wechat-image" src="travel/images/wechat.jpg" width="820" height="1214" loading="lazy" alt="秋鴿 Studiooo_ 微信二维码"><p class="wechat-id">微信号：<code>Studiooo_</code></p><button class="portal-button" type="button" data-copy-wechat>复制微信传送门</button></section>
 </div>
 <section id="galleryPage" class="page-section hidden" aria-labelledby="galleryHeading" hidden>
 <div class="page-intro"><div class="eyebrow">REAL STORIES / SELECTED WORK</div><h2 id="galleryHeading" tabindex="-1">客片展示</h2><p>在莫斯科与圣彼得堡，记录属于你们的真实瞬间。</p></div>
@@ -283,6 +300,7 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
     locationRow.appendChild(locationLabel);locationRow.appendChild(locationValue);e('lines').appendChild(locationRow);
     var lines=['秋鸽 Studiooo_｜婚纱摄影定制意向','拍摄城市：'+(city==='moscow'?'莫斯科':'圣彼得堡'),'摄影套餐：'+(pkg==='A'?'A套餐（2–3小时）':'B套餐（4–6小时）')+' '+money(base)+'（标准价）','妆造服务：'+(selfMakeup?'自备妆造':'专业妆造及跟妆（已包含）'),'摄影套餐实收报价：'+money(received),'视频服务：'+(film==='none'?'不加购':film==='short'?'无剧情动态影像 +¥1,800':'仪式及情绪影像 +¥2,500'),'私人订制·神父主持仪式：'+(hasCeremony?'8,000₽':'不加购'),'意向拍摄地点：'+placeDescription,'摄影师自由创作：'+(document.querySelector('input[name="freestyle"]').checked?'已选择（不另收费）':'未选择'),'场地许可：'+(venue?rub(venue):'无已选付费场地'),'人民币部分：'+money(received+video),'卢布部分：'+rub(rubTotal),'人民币参考总价：'+money(total),'地点备注：'+(e('locationNote').value.trim()||'无'),'参考汇率：1₽ = ¥0.08375（固定参考，非实时）','备注：按参考汇率折算；实际卢布款项依付款时确认的汇率结算。场地入场门票和其他未选项目另计。','此报价为初步参考，档期、场地许可、额外门票及实际方案须由摄影师确认。'];
     if(makeupDiscount)lines.splice(4,0,'自备妆造优惠：−'+money(makeupDiscount));
+    if(e('wedding-date-value').value)lines.splice(2,0,'意向拍摄时间：'+e('wedding-date-value').value);
     e('copy').setAttribute('data-text',lines.join('\n'));
   }
   function fallbackCopy(text,button){
@@ -317,7 +335,7 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
     Object.keys(pages).forEach(function(name){pages[name].hidden=name!==key;pages[name].classList.toggle('hidden',name!==key)});
     document.querySelectorAll('.site-nav .page-tabs a').forEach(function(link){if(link.hash==='#'+key)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
     document.getElementById('sticky').classList.toggle('hidden',key!=='plan');
-    document.title='秋鸽 Studiooo_｜'+({plan:'报价&拍摄计划',gallery:'客片展示',faq:'FAQ','booking-info':'约拍须知',about:'关于摄影师'}[key]);
+    document.title='秋鸽 Studiooo_｜'+({plan:'婚纱拍摄&报价',gallery:'客片展示',faq:'FAQ','booking-info':'约拍须知',about:'关于摄影师'}[key]);
     document.dispatchEvent(new CustomEvent('studio:page',{detail:{key:key}}));
     if(focus){window.scrollTo(0,0);var heading=document.getElementById(key==='gallery'?'galleryHeading':key==='faq'?'faqHeading':key==='booking-info'?'bookingInfoHeading':key==='about'?'aboutHeading':'cityHeading');heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true})}
   }
@@ -367,6 +385,40 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
  search.addEventListener('input',updateGallery);updateGallery();
 })();
 </script>
-<script src="studio-visual.js?v=about-20261011-1"></script>
+<script>
+(function(){'use strict';const $=id=>document.getElementById(id);
+const dateParts=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Moscow',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+const today=['year','month','day'].map(k=>dateParts.find(p=>p.type===k).value).join('-');
+let viewYear=+today.slice(0,4),viewMonth=+today.slice(5,7)-1,dateMode='single',pendingDate=null,dateRanges=[];
+const dateKey=(y,m,d)=>new Date(Date.UTC(y,m,d)).toISOString().slice(0,10);
+const nextDay=key=>{let [y,m,d]=key.split('-').map(Number);return dateKey(y,m-1,d+1)};
+function fullDate(key){let [y,m,d]=key.split('-').map(Number);return y+'年'+m+'月'+d+'日'}
+function rangeLabel([start,end]){if(start===end)return fullDate(start);let a=start.split('-'),b=end.split('-');return fullDate(start)+'—'+(a[0]!==b[0]?fullDate(end):a[1]!==b[1]?+b[1]+'月'+ +b[2]+'日':+b[2]+'日')}
+function mergeDates(ranges){let merged=[];ranges.sort((a,b)=>a[0].localeCompare(b[0])).forEach(([start,end])=>{let last=merged[merged.length-1];if(last&&start<=nextDay(last[1]))last[1]=last[1]>end?last[1]:end;else merged.push([start,end])});return merged}
+function updatePlan(){let field=$('wedding-date-value'),value=dateRanges.length?dateRanges.map(rangeLabel).join('；'):'';if(field.value!==value){field.value=value;field.dispatchEvent(new Event('change',{bubbles:true}))}}
+function renderCalendar(){
+ $('month-title').textContent=viewYear+'年'+(viewMonth+1)+'月';$('month-prev').disabled=dateKey(viewYear,viewMonth,1)<=today.slice(0,7)+'-01';
+ $('date-single').setAttribute('aria-pressed',String(dateMode==='single'));$('date-range').setAttribute('aria-pressed',String(dateMode==='range'));
+ $('calendar-days').replaceChildren();let offset=(new Date(Date.UTC(viewYear,viewMonth,1)).getUTCDay()+6)%7,days=new Date(Date.UTC(viewYear,viewMonth+1,0)).getUTCDate();
+ for(let n=0;n<Math.ceil((offset+days)/7)*7;n++){let day=n-offset+1;if(day<1||day>days){let blank=document.createElement('span');blank.className='date-blank';blank.setAttribute('aria-hidden','true');$('calendar-days').append(blank);continue}
+  let key=dateKey(viewYear,viewMonth,day),b=document.createElement('button');b.type='button';b.textContent=day;b.dataset.date=key;b.setAttribute('aria-label',fullDate(key));b.disabled=key<today;
+  b.setAttribute('aria-pressed',String(dateRanges.some(([start,end])=>key>=start&&key<=end)));
+  if(dateRanges.some(([start,end])=>key===start||key===end))b.classList.add('range-edge');if(key===pendingDate)b.classList.add('pending');if(key===today)b.classList.add('is-today');
+  b.onclick=()=>{if(dateMode==='single'){dateRanges=[[key,key]];pendingDate=null}else if(pendingDate){dateRanges=mergeDates([...dateRanges,[key<pendingDate?key:pendingDate,key>pendingDate?key:pendingDate]]);pendingDate=null}else pendingDate=key;renderCalendar()};$('calendar-days').append(b);
+ }
+ $('date-status').textContent=pendingDate?'已选起始日 '+fullDate(pendingDate)+'，再点一个日期完成区间。':dateMode==='range'?'先点起始日，再点结束日；完成后可继续添加另一段。':'点选一个意向拍摄日期。';
+ $('date-ranges').replaceChildren();dateRanges.forEach((range,i)=>{let b=document.createElement('button'),label=rangeLabel(range);b.type='button';b.textContent=label+' ×';b.setAttribute('aria-label','移除 '+label);b.onclick=()=>{dateRanges.splice(i,1);renderCalendar()};$('date-ranges').append(b)});
+ $('date-cancel').hidden=pendingDate===null;$('date-clear').disabled=!dateRanges.length&&pendingDate===null;updatePlan();
+}
+function moveMonth(delta){let d=new Date(Date.UTC(viewYear,viewMonth+delta,1));if(dateKey(d.getUTCFullYear(),d.getUTCMonth(),1)<today.slice(0,7)+'-01')return;viewYear=d.getUTCFullYear();viewMonth=d.getUTCMonth();renderCalendar()}
+$('month-prev').onclick=()=>moveMonth(-1);$('month-next').onclick=()=>moveMonth(1);
+$('date-single').onclick=()=>{dateMode='single';pendingDate=null;renderCalendar()};$('date-range').onclick=()=>{dateMode='range';pendingDate=null;renderCalendar()};
+$('date-clear').onclick=()=>{dateRanges=[];pendingDate=null;renderCalendar()};$('date-cancel').onclick=()=>{pendingDate=null;renderCalendar()};
+document.querySelectorAll('[data-copy-wechat]').forEach(button=>button.onclick=async()=>{try{await navigator.clipboard.writeText('Studiooo_');button.textContent='微信号已复制 ✓';setTimeout(()=>button.textContent='复制微信传送门',1800)}catch(e){window.prompt('请复制微信号','Studiooo_')}});
+
+$('resetPlan').addEventListener('click',()=>{dateRanges=[];pendingDate=null;dateMode='single';viewYear=+today.slice(0,4);viewMonth=+today.slice(5,7)-1;renderCalendar()});
+renderCalendar();})();
+</script>
+<script src="studio-visual.js?v=wedding-dates-20261211-1"></script>
 </body>
 </html>

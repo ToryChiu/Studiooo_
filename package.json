@@ -1,6 +1,6 @@
 {
   "name": "studiooo-quote-regression",
   "private": true,
-  "scripts": {"build": "node build-booking.cjs", "test": "node test-makeup.cjs && node test-routes.cjs && node test-visual.cjs && node test-booking.cjs && node test-about.cjs && node test-travel.cjs"},
+  "scripts": {"build": "node build-booking.cjs", "test": "node test-makeup.cjs && node test-routes.cjs && node test-visual.cjs && node test-booking.cjs && node test-about.cjs && node test-travel.cjs && node test-wedding-dates.cjs"},
   "devDependencies": {"jsdom": "30.1.2"}
 }

@@ -27,14 +27,14 @@ for(const [saved,system,expected] of [[null,false,'light'],[null,true,'dark'],['
  assert.equal(p.d.documentElement.dataset.theme,expected);assert.equal(p.d.querySelector('.signature'),null);assert.equal(p.d.querySelector('header .brand').textContent,'秋鸽 Studiooo_');assert.equal(p.d.querySelector('#waveCanvas'),null);
  p.d.getElementById('themeToggle').click();assert.equal(p.d.documentElement.dataset.theme,expected==='dark'?'light':'dark');
  assert.equal(p.w.localStorage.getItem('studio-theme'),p.d.documentElement.dataset.theme);assert.equal(p.d.getElementById('copy').dataset.text,before);assert.equal(p.d.getElementById('total').textContent,'¥6,988');
- assert.equal(p.d.querySelectorAll('#sectionLinks button').length,7);assert(p.d.getElementById('planPage').classList.contains('is-entering'));
- const headings=['cityHeading','photoHeading','makeupHeading','videoHeading','ceremonyHeading','locationHeading'];headings.forEach((id,i)=>{p.d.getElementById(id).closest('section').getBoundingClientRect=()=>({top:i*400-350})});p.d.getElementById('quote').getBoundingClientRect=()=>({top:3000});p.w.dispatchEvent(new p.w.Event('resize'));
+ assert.equal(p.d.querySelectorAll('#sectionLinks button').length,9);assert(p.d.getElementById('planPage').classList.contains('is-entering'));
+ const headings=['cityHeading','photoHeading','makeupHeading','videoHeading','ceremonyHeading','locationHeading','weddingDatesHeading','weddingWechatHeading'];headings.forEach((id,i)=>{p.d.getElementById(id).closest('section').getBoundingClientRect=()=>({top:i*400-350})});p.d.getElementById('quote').getBoundingClientRect=()=>({top:3000});p.w.dispatchEvent(new p.w.Event('resize'));
  assert(p.d.querySelector('#sectionLinks button[aria-current="step"]').textContent.includes('套餐'));assert.equal(p.d.getElementById('scrollLabel').textContent,'套餐');
  p.d.querySelectorAll('#sectionLinks button')[2].click();assert.equal(p.w.location.hash,'#plan');assert.equal(p.d.getElementById('makeupHeading').closest('section').dataset.scrolled,'true');
  p.d.querySelector('input[name="makeup"][value="self"]').click();assert.equal(p.d.getElementById('total').textContent,'¥5,988');
  for(const key of ['gallery','faq','plan','gallery','plan']){
   p.w.location.hash='#'+key;p.w.dispatchEvent(new p.w.HashChangeEvent('hashchange'));p.flush();
-  assert.equal(p.d.querySelectorAll('#sectionLinks button').length,key==='gallery'?3:key==='faq'?0:7);
+  assert.equal(p.d.querySelectorAll('#sectionLinks button').length,key==='gallery'?3:key==='faq'?0:9);
   assert.equal(p.d.querySelector('.line-sidebar').hidden,key==='faq');assert.equal(p.d.getElementById('scrollLabel').hidden,key==='faq');
   if(key==='faq'){assert.equal(p.d.getElementById('faqHeading').textContent,'Your questions,answered.');assert.equal(p.d.querySelector('.page-tabs a[href="#faq"]').textContent,'FAQ');assert.equal(p.d.title,'秋鸽 Studiooo_｜FAQ');assert.equal(p.d.querySelectorAll('#faqPage .faq-toggle').length,5);assert.equal(p.d.querySelectorAll('#faqPage .faq-answer').length,5)}
   assert.equal(p.d.getElementById(key+'Page').hidden,false);assert(p.d.getElementById(key+'Page').classList.contains('is-entering'));
