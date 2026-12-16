@@ -257,6 +257,24 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
     if(main==='vladimir')return places.length<=1 || (isCompactCluster(places)&&places.length<=3);
     return places.length<=2 || (isCompactCluster(places)&&places.length<=3);
   }
+  function buildCopyLines(city,pkg,film,hasCeremony,selfMakeup,received,video,venue,rubTotal,total,placeDescription,dateValue,locationNote){
+    var lines=['秋鸽 Studiooo_｜婚纱摄影定制意向','拍摄城市：'+(city==='moscow'?'莫斯科':'圣彼得堡')];
+    if(dateValue)lines.push('意向拍摄时间：'+dateValue);
+    lines.push('摄影套餐：'+(pkg==='A'?'A套餐（2–3小时）':'B套餐（4–6小时）'));
+    lines.push('妆造服务：'+(selfMakeup?'自备妆造':'专业妆造及跟妆（已包含）'));
+    lines.push('套餐价格：'+money(received));
+    if(video)lines.push('视频服务：'+(film==='short'?'无剧情动态影像':'仪式及情绪影像')+' +'+money(video));
+    if(hasCeremony)lines.push('私人订制·神父主持仪式：'+rub(8000));
+    lines.push('意向拍摄地点：'+placeDescription);
+    if(venue)lines.push('场地许可预估价格：'+rub(venue));
+    if(locationNote.trim())lines.push('地点备注：'+locationNote.trim());
+    if(video||rubTotal){
+      lines.push('——————————','【总价参考】');
+      if(rubTotal)lines.push('人民币部分：'+money(received+video),'卢布部分：'+rub(rubTotal));
+      lines.push('「参考总价」：'+total.toLocaleString('zh-CN')+'元');
+    }
+    return lines;
+  }
   function update(){
     var city=selected('city')||'moscow',pkg=selected('pkg')||'A',film=selected('film')||'none',hasCeremony=selected('ceremony')==='yes',main=selected('mainplace')||'none',selfMakeup=selected('makeup')==='self';
     if(previousCity&&previousCity!==city){
@@ -316,9 +334,7 @@ header{text-align:center;padding:49px 0 31px}.brand{font:21px Georgia,"Times New
     var locationLabel=document.createElement('span');locationLabel.textContent='意向拍摄地点';
     var locationValue=document.createElement('strong');locationValue.textContent=placeDescription;
     locationRow.appendChild(locationLabel);locationRow.appendChild(locationValue);e('lines').appendChild(locationRow);
-    var lines=['秋鸽 Studiooo_｜婚纱摄影定制意向','拍摄城市：'+(city==='moscow'?'莫斯科':'圣彼得堡'),'摄影套餐：'+(pkg==='A'?'A套餐（2–3小时）':'B套餐（4–6小时）')+' '+money(base)+'（标准价）','妆造服务：'+(selfMakeup?'自备妆造':'专业妆造及跟妆（已包含）'),'摄影套餐实收报价：'+money(received),'视频服务：'+(film==='none'?'不加购':film==='short'?'无剧情动态影像 +¥1,800':'仪式及情绪影像 +¥2,500'),'私人订制·神父主持仪式：'+(hasCeremony?'8,000₽':'不加购'),'意向拍摄地点：'+placeDescription,'摄影师自由创作：'+(document.querySelector('input[name="freestyle"]').checked?'已选择（不另收费）':'未选择'),'场地许可：'+(venue?rub(venue):'无已选付费场地'),'人民币部分：'+money(received+video),'卢布部分：'+rub(rubTotal),'人民币参考总价：'+money(total),'地点备注：'+(e('locationNote').value.trim()||'无'),'参考汇率：1₽ = ¥0.08375（固定参考，非实时）','备注：按参考汇率折算；实际卢布款项依付款时确认的汇率结算。场地入场门票和其他未选项目另计。','此报价为初步参考，档期、场地许可、额外门票及实际方案须由摄影师确认。'];
-    if(makeupDiscount)lines.splice(4,0,'自备妆造优惠：−'+money(makeupDiscount));
-    if(e('wedding-date-value').value)lines.splice(2,0,'意向拍摄时间：'+e('wedding-date-value').value);
+    var lines=buildCopyLines(city,pkg,film,hasCeremony,selfMakeup,received,video,venue,rubTotal,total,placeDescription,e('wedding-date-value').value,e('locationNote').value);
     e('copy').setAttribute('data-text',lines.join('\n'));
   }
   function fallbackCopy(text,button){
